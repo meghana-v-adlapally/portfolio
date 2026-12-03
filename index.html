@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Meghana Vadlapally · Software Engineer</title>
+        <meta name="description" content="Meghana Vadlapally, software engineer who loves building things, from backend services to user interfaces and AI tools.">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css"
+            integrity="sha256-46qynGAkLSFpVbEBog43gvNhfrOj+BmwXdxFgVK/Kvc=" crossorigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css?family=Lora:400,700|Roboto+Slab:400,700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+        <header>
+            <div class="logo">
+                <img src="img/mv.png" alt="MV logo">
+            </div>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About Me</a></li>
+                    <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
+                    <li class="nav__item"><a href="#work" class="nav__link">My Work</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Introduction -->
+        <section class="intro" id="home">
+            <h1 class="section__title section__title--intro">
+                Hi, I am <strong>Meghana Vadlapally</strong>
+            </h1>
+            <p class="section__subtitle section__subtitle--intro">Software Engineer</p>
+            <img src="img/megha01.jpg" alt="Portrait of Meghana Vadlapally" class="intro__img">
+        </section>
+
+
+        <!-- About me -->
+        <section class="about-me" id="about">
+            <h2 class="section__title section__title--about">About Me</h2>
+            <p class="section__subtitle section__subtitle--about">Software Engineer</p>
+
+            <div class="about-me__body">
+                <p>I'm a software engineer, and I build things because I'm curious about how they work. I like taking an idea from a rough sketch to something real that people use, and that curiosity has taken me across the whole stack, from backend services and data pipelines to the interface components people click every day. I care about the details that make software feel good: fast pages, clean APIs, and interfaces that work for everyone. Lately I've been exploring AI by building agents and small tools to see what they can do. When something catches my interest, I usually end up building it.</p>
+
+                <h3>Education</h3>
+                <ul class="edu-list">
+                    <li>
+                        <p class="edu-list__school">University at Buffalo, SUNY</p>
+                        <p><i>M.S. in Computer Science &amp; Engineering</i> · Feb 2021</p>
+                    </li>
+                    <li>
+                        <p class="edu-list__school">Jawaharlal Nehru Technological University</p>
+                        <p><i>B.Tech. in Information Technology</i> · May 2017</p>
+                    </li>
+                </ul>
+
+                <h3>Technical Skills</h3>
+                <p><b>Languages:</b> TypeScript, JavaScript, Java, Python, Go, SQL, HTML, CSS</p>
+                <p><b>Frontend:</b> React, Next.js, Preact, Angular, React Native</p>
+                <p><b>Backend:</b> Node.js, Spring Boot, REST, GraphQL, Kafka, PostgreSQL, Redis</p>
+                <p><b>Cloud &amp; DevOps:</b> OCI, AWS, Kubernetes, Docker, Terraform, Jenkins, GitHub Actions, OpenTelemetry</p>
+                <p><b>AI:</b> LLMs, agentic AI, MCP, RAG, AI evaluations, embeddings</p>
+                <p><b>Quality:</b> Jest, Playwright, React Testing Library, accessibility (WCAG 2.1, ARIA), web performance</p>
+
+                <h3>Beyond Code</h3>
+                <p>I'm a fine art photographer (<a href="https://www.instagram.com/megha_lens/" target="_blank" rel="noopener">@megha_lens</a>), I write technical articles on <a href="https://meghanareddy500.medium.com/">Medium</a>, and I love reading and writing stories.</p>
+            </div>
+        </section>
+
+
+        <!-- Experience -->
+        <section class="experience" id="experience">
+            <h2 class="section__title section__title--experience">Experience</h2>
+            <p class="section__subtitle section__subtitle--work">Where I've worked</p>
+
+            <article class="job">
+                <div class="job__head">
+                    <h3>Software Engineer · Oracle</h3>
+                    <span class="job__date">Jul 2021 – Present</span>
+                </div>
+            </article>
+
+            <article class="job">
+                <div class="job__head">
+                    <h3>Full Stack Engineer · Infobase</h3>
+                    <span class="job__date">Mar 2017 – Jan 2019</span>
+                </div>
+            </article>
+        </section>
+
+
+        <!-- My Work -->
+        <section class="my-work" id="work">
+            <h2 class="section__title section__title--work">My Work</h2>
+            <p class="section__subtitle section__subtitle--work">A selection of things I've built</p>
+
+            <div class="portfolio">
+                <!-- Project 01: replace img/p1.svg with your screenshot -->
+                <a href="https://github.com/meghana-v-adlapally/movie-recs" class="portfolio__item">
+                    <div class="container">
+                        <img src="img/p1.svg" alt="" class="portfolio__img">
+                        <div class="centered">Movie Recommender</div>
+                    </div>
+                    <p class="portfolio__desc">Finds similar movies with OpenAI embeddings · Python, OpenAI</p>
+                </a>
+
+                <!-- Project 02: TODO add the Surprise Alarm repo or live URL -->
+                <a href="https://github.com/meghana-v-adlapally" class="portfolio__item">
+                    <div class="container">
+                        <img src="img/p2.svg" alt="" class="portfolio__img">
+                        <div class="centered">Surprise Alarm</div>
+                    </div>
+                    <p class="portfolio__desc">A Spotify-powered music alarm · React, TypeScript, Spotify API</p>
+                </a>
+
+                <!-- Project 03 -->
+                <a href="https://github.com/meghana-v-adlapally/hunt-job-search-skill" class="portfolio__item">
+                    <div class="container">
+                        <img src="img/p3.svg" alt="" class="portfolio__img">
+                        <div class="centered">Hunt</div>
+                    </div>
+                    <p class="portfolio__desc">An open-source AI skill that runs a job search in one command</p>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+            <a href="mailto:meghana.vadlapally5@gmail.com" class="footer__link">meghana.vadlapally5@gmail.com</a>
+            <ul class="social-list">
+                <li class="social-list__item">
+                    <a class="social-list__link" href="https://www.linkedin.com/in/meghana-vadlapally/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </li>
+                <li class="social-list__item">
+                    <a class="social-list__link" href="https://github.com/meghana-v-adlapally" aria-label="GitHub"><i class="fab fa-github-square"></i></a>
+                </li>
+                <li class="social-list__item">
+                    <a class="social-list__link" href="https://meghanareddy500.medium.com/" aria-label="Medium"><i class="fab fa-medium"></i></a>
+                </li>
+                <li class="social-list__item">
+                    <a class="social-list__link" href="https://www.npmjs.com/~meghana-vadlapally" aria-label="npm"><i class="fab fa-npm"></i></a>
+                </li>
+            </ul>
+        </footer>
+
+        <script src="js/index.js"></script>
+    </body>
+</html>
